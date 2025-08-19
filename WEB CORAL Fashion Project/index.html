@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giyim Sitesi</title>
+    <link rel="stylesheet" href="assets/style.css">
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="assets/script.js"></script>
+
+</head>
+<div class="search-panel-container unvisible">
+    <div class="search-panel-top">
+        <i id="search" class="bi bi-search"></i>
+        <input type="text" class="search-input" placeholder="Search...">
+        <i class="bi bi-x-lg search-close-icon"></i>
+    </div>
+    <hr>
+</div>
+<div class="filter-menu-container">
+    <div class="filter-menu-header">
+        FILTERS
+        <button class="filter-close-btn">×</button>
+    </div>
+
+    <div class="filter-content">
+        <!-- Category Filter -->
+        <div class="filter-category">
+            <div class="filter-category-title">Category</div>
+            <div class="filter-options" data-filter="category">
+                <div class="filter-option" data-value="dress">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">Dress</span>
+                </div>
+                <div class="filter-option" data-value="bag">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">Bag</span>
+                </div>
+                <div class="filter-option" data-value="scarf">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">Scarf</span>
+                </div>
+                <div class="filter-option" data-value="shoe">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">Shoe</span>
+                </div>
+                <div class="filter-option" data-value="glasses">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">Glasses</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Price Filter -->
+        <div class="filter-category">
+            <div class="filter-category-title">Price Range</div>
+            <div class="filter-options" data-filter="price">
+                <div class="filter-option" data-value="0-199">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">$0 - $199</span>
+                </div>
+                <div class="filter-option" data-value="200-399">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">$200 - $399</span>
+                </div>
+                <div class="filter-option" data-value="400-999">
+                    <div class="filter-checkbox"></div>
+                    <span class="filter-option-label">$400 - $999</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="filter-actions">
+        <button class="apply-filter-btn">Apply Filters</button>
+    </div>
+</div>
+
+<!-- Filter Overlay -->
+<div class="filter-overlay"></div>
+
+<body>
+    <div class="independent-hamburger-menu">
+        <h1 class="hamburger-menu-header">CATEGORIES</h1>
+        <ul class="hamburger-menu">
+            <li>Jewelry & Accessories</li>
+            <li>Clothing & Shoes</li>
+            <li>Home & Living</li>
+            <li>Wedding & Party</li>
+            <li>Toys & Entertainment</li>
+            <li>Art & Collectibles</li>
+            <li>Craft Supplies & Tools</li>
+        </ul>
+    </div>
+
+    <section class="header px">
+        <ul class="top-header">
+
+            <li>
+                <div class="navigator-icons">
+                    <div><i id="hamburger" class="bi bi-list hamburger-icon"></i>
+
+                    </div>
+                    <div> <i id="search" class="bi bi-search search-icon"></i></div>
+
+
+                </div>
+            </li>
+
+            <li><span class="logo">CORAL</span></li>
+            <li>
+                <ul id="main" class="account-container">
+                    <li><a href="#" class="account-button"><i class="bi bi-person-fill"></i>Account</a>
+                        <ul>
+                            <li><a href="#">My Profile</a></li>
+                            <li><a href="#">Settings</a></li>
+                            <li><a href="#">Sign out</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" class="shopping-button"><i class="bi bi-bag-fill shopping-button"></i>Shoping</a>
+                        <ul>
+                            <li><a href="#">View Cart</a></li>
+                            <li><a href="#">My Orders</a></li>
+                            <li><a href="#">Recently Viewed</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </li>
+        </ul>
+        <hr class="header-line" style="color: #E3E3E3;">
+        <ul class="category-menu">
+            <li>Jewelry & Accessories</li>
+            <li>Clothing & Shoes</li>
+            <li>Home & Living</li>
+            <li>Wedding & Party</li>
+            <li>Toys & Entertainment</li>
+            <li>Art & Collectibles</li>
+            <li>Craft Supplies & Tools</li>
+        </ul>
+        <div class="product">
+            <div class="content">
+                <div>
+                    <span class="product-header">Collection</span>
+                </div>
+                <div class="product-desc">You can explore ans shop many differnt collection
+                    from various barands here.</div>
+                <div class=>
+                    <button class="product-button">
+                        <i class="bi bi-bag-fill"></i>
+                        <span>Shop Now</span>
+                    </button>
+                </div>
+            </div>
+            <img class="product-image" src="assets/img/product.jpg" alt="">
+        </div>
+
+    </section>
+
+    <section class="brand-logos">
+        <ul class="brand-logo-list px">
+            <li><img src="/assets/img/brand-1.png" alt=""></li>
+            <li><img src="/assets/img/brand-2.png" alt=""></li>
+            <li><img src="/assets/img/brand-3.png" alt=""></li>
+            <li><img src="/assets/img/brand-4.png" alt=""></li>
+            <li><img src="/assets/img/brand-5.png" alt=""></li>
+        </ul>
+
+    </section>
+
+    <section class="hot-category">
+
+        <div class="item-category-list-wrapper"><span class="vertical-text">Explore new and popular styles</span>
+            <div><img class="top-category-img" src="assets/img/item-large-category.jpg" alt=""></div>
+
+            <div class="item-category-list">
+                <div><img src="assets/img/item-category1.jpg" alt=""></div>
+                <div><img src="assets/img/item-category2.jpg" alt=""></div>
+                <div><img src="assets/img/item-category3.jpg" alt=""></div>
+                <div><img src="assets/img/item-category4.jpg" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="grid-products px">
+        <div class="section-title">Or Subscribe To The Newsletter</div>
+        <div class="top-section-products">
+            <div>
+                <ul>
+                    <li class="top-section-products-list-item active">All Products</li>
+                    <li class="top-section-products-list-item">T-Shirt</li>
+                    <li class="top-section-products-list-item">Hoodies</li>
+                    <li class="top-section-products-list-item">Jacket</li>
+                </ul>
+
+            </div>
+
+            <div>
+                <button class="filter-button"><i class="bi bi-funnel-fill"></i>Filter</button>
+            </div>
+        </div>
+
+        <div class="products-list-wrapper">
+            <div class="products-list">
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-1.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Adicolor Classics Joggers</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Dress</span>
+                            <span class="product-price-text">$456</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-2.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Nike Sportswear Futura Luxe</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Bag</span>
+                            <span class="product-price-text">$250</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-3.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Geometric print Scarf</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Scarf</span>
+                            <span class="product-price-text">$456</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-4.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Yellow Reserved Hoodie</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Dress</span>
+                            <span class="product-price-text">$677</span>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-5.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Basic Dress Green</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Dress</span>
+                            <span class="product-price-text">$299</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-6.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Nike Air Zoom Pegasus</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Shoe</span>
+                            <span class="product-price-text">$120</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-7.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Nike Repel Miler</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Dress</span>
+                            <span class="product-price-text">$50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="products-list-item">
+                    <img class="top-product-image" src="assets/img/product-8.jpg" alt="">
+                    <div class="product-info">
+                        <span class="product-title-text">Nike Sportswear Futura Luxe</span>
+                        <div class="category-and-price-text">
+                            <span class="product-category-text">Glasses</span>
+                            <span class="product-price-text">$899</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="brand-banner px">
+        <div class="brand-banner-content">
+            <img class="brand-logo" src="assets/img/brand-logo.png" alt="">
+            <span class="brand-desc">Lustrous yet understated. The new evening
+                wear collection exclusively offered at the
+                reopened Giorgio Armani boutique in Los
+                Angeles.</span>
+            <button class="brand-button">See Collection</button>
+        </div>
+    </section>
+
+    <section class="slider-products px">
+        <h1 class="best-sellers-header">Best Sellers</h1>
+        <div class="top-section-products">
+            <ul>
+                <li class="active">all products</li>
+                <li>t-shirt</li>
+                <li>hoodies</li>
+                <li>jacket</li>
+            </ul>
+            <button class="show-all-button">show all</button>
+        </div>
+
+        <div class="slider-container">
+
+
+        </div>
+    </section>
+
+    <section class="newsletter-instagram">
+        <div class="newsletter-instagram-container">
+            <h1 class="card-header">Follow products and discounts on Instagram</h1>
+            <div class="card-images-list">
+                <img src="assets/img/card-1.jpg" alt="">
+                <img src="assets/img/card-2.jpg" alt="">
+                <img src="assets/img/card-3.jpg" alt="">
+                <img src="assets/img/card-4.jpg" alt="">
+                <img src="assets/img/card-5.jpg" alt="">
+                <img src="assets/img/card-6.jpg" alt="">
+            </div>
+            <h1 class="card-header-bottom">Or subscribe to the newsletter</h1>
+            <div class="email-input-container">
+                <div class="newsletter-form">
+                    <input type="text" class="email-input" placeholder="Enter your email address">
+                    <button class="submit-button" type="submit">SUBMIT</button>
+                </div>
+                <span id="warning-text"></span>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="top-footer">
+            <div class="left-footer">
+                <h1 class="footer-left-logo">CORAL</h1>
+
+                <span class="footer-desc">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit, sed do eiusmod tempor incididunt ut labore et
+                    dolore magna aliqua</span>
+
+                <ul class="footer-icon-list">
+                    <li><img src="assets/img/icon-1.png" alt=""></li>
+                    <li><img src="assets/img/icon-2.png" alt=""></li>
+                    <li><img src="assets/img/icon-3.png" alt=""></li>
+                    <li><img src="assets/img/icon-4.png" alt=""></li>
+                </ul>
+                <!-- 
+                <div class="footer-icon-list">
+                    <img src="assets/img/icon-1.png" alt="">
+                    <img src="assets/img/icon-2.png" alt="">
+                    <img src="assets/img/icon-3.png" alt="">
+                    <img src="assets/img/icon-4.png" alt="">
+                </div>
+                 -->
+            </div>
+            <div class="footer-menu">
+                <h2 class="footer-menu-header">CATALOG</h2>
+                <ul class="footer-menu-list">
+                    <li>Necklaces</li>
+                    <li>hoodies</li>
+                    <li>Jewelry Box</li>
+                    <li>t-shirt</li>
+                    <li>jacket</li>
+                </ul>
+            </div>
+            <div class="footer-menu">
+                <h2 class="footer-menu-header">ABOUT US</h2>
+                <ul class="footer-menu-list">
+                    <li>Our Producers</li>
+                    <li>Sitemap</li>
+                    <li>FAQ</li>
+                    <li>About Us</li>
+                    <li>Terms & Conditions</li>
+                </ul>
+            </div>
+            <div class="footer-menu">
+                <h2 class="footer-menu-header">CUSTOMER SERVICES</h2>
+                <ul class="footer-menu-list">
+                    <li>Contact Us</li>
+                    <li>Track Your Order</li>
+                    <li>Product Care & Repair</li>
+                    <li>Book an Appointment</li>
+                    <li>Shipping & Returns</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bottom-footer">
+            <div class="bottom-footer-content px">
+                <span>© 2022 Coral , Inc.</span>
+                <img src="assets/img/payment-logos.png" alt="">
+                <span>Scroll to top<i class="bi bi-arrow-up"></i></span>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
